@@ -244,7 +244,7 @@ const cdQ = new Question({
     * regardless of exact spacing 
     */
     correctAnswer: ["cd.system/src", "cdsystem/src"],
-    source: "CS 193 - EDIT LATER"
+    source: "CS 193 - Terminal, SSH, Vim Lecture"
 })
 const gitCommitQ = new Question({
     overview: "Your changes are great, but unfortunately they aren't being pushed properly. Finish the current workflow",
@@ -284,4 +284,53 @@ const gitBranchQ = new Question({
     correctAnswer: `gitcheckout-bdoor`,
     source: "CS 193 - Git Introduction Lecture"
 });
-const questionList = [hackathonProjectQ, substringPasswordQ, cdQ, loopQ, parseIntQ, gitBranchQ, synchronizedQ, gitCommitQ];
+const exceptionQ = new Question({
+    overview: "Uh oh! There's a random error deep in the code!",
+    mission: "MISSION: Fix the error by choosing the correct exception",
+    code: `public void run() {
+    for (int i = 3; i >= 1; i--) {
+        IO.println(i);
+        try {
+            Thread.sleep(500);
+        } catch (_____________________ e) {
+            return;                            
+        }
+    }
+}`,
+    question: "Choose the correct exception",
+    option1: "NullPointerException",
+    option2: "IllegalArgumentException",
+    option3: "ConcurrentModificationException",
+    option4: "InterruptedException",
+    isMCQ: true,
+    /* 
+    * Correct answers are written with no spaces to match the code after trimming the whitespace.
+    * While in the case of git it could technically make the answer incorrect, this allows most java code to pass correctly
+    * regardless of exact spacing 
+    */
+    correctAnswer: "4",
+    source: "CS 180 - Threads Lecture"
+});
+const cssQ = new Question({
+    overview: "Now all of the hackathon's websites look wacky. Seems like nothing is safe!",
+    mission: "MISSION: Choose the right property to change the text color of the body back to black",
+    code: `body {
+    display: flex;
+    flex-direction: column;
+    ____: black;
+}`,
+    question: "Choose the correct property to change text color",
+    option1: "color",
+    option2: "text-color",
+    option3: "font-color",
+    option4: "font-style",
+    isMCQ: true,
+    /* 
+    * Correct answers are written with no spaces to match the code after trimming the whitespace.
+    * While in the case of git it could technically make the answer incorrect, this allows most java code to pass correctly
+    * regardless of exact spacing 
+    */
+    correctAnswer: "1",
+    source: "CS 193 - HW 2 Personal Site"
+});
+const questionList = [cssQ, hackathonProjectQ, substringPasswordQ, cdQ, loopQ, exceptionQ, parseIntQ, gitBranchQ, synchronizedQ, gitCommitQ];

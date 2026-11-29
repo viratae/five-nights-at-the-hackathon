@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Five Nights at the Hackaton</title>
+    <title>Five Nights at the Hackathon</title>
     <link rel="stylesheet" href="src/style.css">
     <link rel="icon" href="src/images/favicon.png">
 </head>
 <body>
     <div id="overlay" class=""></div>
     <!-- 
-        We have separate pages instead of changing the background to avoid the 
+        We have separate pages we hide and display instead of changing the background to avoid the 
         "black flash" as much as possible
      -->
     <div id="startPage" class="">
@@ -98,6 +98,10 @@
     <div id="winPage" class="hidden">
         <h1 class="glow stretch">YOU SURVIVED</h1>
         <h5 class="stretch">For Now</h5>
+    </div>
+    <!-- Shows a warning page if the screen is too small -->
+    <div id="hidePage" class="">
+        <p>Warning: This screen is too small to properly play this game.</p>
     </div>
     <script type="module" src="./src/index.js"></script>
 </body>

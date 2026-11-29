@@ -30,7 +30,7 @@ const game = (function game() {
                 clockTime++;
                 renderer.renderTime();
             }
-            // The game sholuld end at 6 AM
+            // The game should end at 6 AM
             if (clockTime == 6) {
                 deactivateTimer();
                 renderer.renderWin();

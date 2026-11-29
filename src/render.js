@@ -173,7 +173,6 @@ const renderer = (function renderer() {
         }
     })
     return {
-        sayHi,
         changeBackgroundImage,
         removeState,
         toggleThreat,

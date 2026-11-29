@@ -393,3 +393,23 @@ input:-webkit-autofill:active {
 .hidden {
     display: none !important;
 }
+#hidePage {
+    display: none;
+    color: white;
+    font-family: monospace;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+}
+@media only screen and (max-width: 768px) {
+ #hidePage {
+    display: flex;
+ }
+ #startPage {
+    display: none;
+ }
+ #overlay {
+    display: none;
+ }
+}
