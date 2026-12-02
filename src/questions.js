@@ -333,4 +333,4 @@ const cssQ = new Question({
     correctAnswer: "1",
     source: "CS 193 - HW 2 Personal Site"
 });
-const questionList = [cssQ, hackathonProjectQ, substringPasswordQ, cdQ, loopQ, exceptionQ, parseIntQ, gitBranchQ, synchronizedQ, gitCommitQ];
+const questionList = [hackathonProjectQ, substringPasswordQ, cssQ, cdQ, loopQ, exceptionQ, parseIntQ, gitBranchQ, synchronizedQ, gitCommitQ];
